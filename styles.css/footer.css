@@ -1,0 +1,16 @@
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 20vh;
+    background-color: #233570;
+    color: #d8e0fc;
+    text-align: center;
+
+    p {
+        text-transform: capitalize;
+        font-size: 1.5rem;
+    }
+}

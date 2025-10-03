@@ -1,0 +1,46 @@
+header {
+    width: 100%;
+    height: 20vh;
+    background-color: #f4f2f2;
+    margin: 0;
+    padding-top: 3%;
+}
+
+.center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 60%;
+    margin: 0 auto;
+}
+
+.life {
+    align-items: center;
+}
+
+.life h1 {
+    color: #6c7cad;
+    font-family: "Playfair Display", serif;
+    font-size: 300%;
+}
+
+.life p {
+    text-transform: uppercase;
+    color: #70abe2;
+    font-family: "Blinker", sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.navigation nav a {
+    text-decoration: none;
+    margin-left: 1rem;
+    font-family: "Blinker", sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: #605f5f;    
+}
+
+.navigation nav a.active {
+    box-shadow: inset 0 -2px 0 0 #605f5f;
+}
